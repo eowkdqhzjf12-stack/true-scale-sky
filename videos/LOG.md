@@ -1,0 +1,5 @@
+# 영상 기록
+| 번호 | 제목 | 주제 | 공개(한국 시간) | 영상 ID | 출처 |
+|---|---|---|---|---|---|
+| 01 | What if Jupiter Replaced the Moon? (True Scale) | 달 자리에 놓은 행성 크기 | 2026-12-21 | uuLwvohfqe4 | NASA planetary fact sheets |
+| 02 | How Deep Is the Ocean, Really? (True Scale) | 바다 깊이 | 2026-12-22 23:00 예약 | 5xmrGC0ox-Q | NOAA, Guinness World Records |
