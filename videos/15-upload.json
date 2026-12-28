@@ -1,0 +1,22 @@
+{
+ "account": "240635",
+ "video_url": "https://raw.githubusercontent.com/eowkdqhzjf12-stack/true-scale-sky/main/videos/15-how-empty-is-an-atom.mp4",
+ "title": "How Empty Is an Atom, Really? (True Scale)",
+ "made_for_kids": false,
+ "privacy_status": "private",
+ "publish_at": "2026-12-29T23:00:00+09:00",
+ "category_id": "28",
+ "tags": [
+  "atom",
+  "hydrogen atom",
+  "proton",
+  "nucleus",
+  "physics",
+  "empty space",
+  "true scale",
+  "size comparison",
+  "science",
+  "quantum"
+ ],
+ "description": "A hydrogen atom drawn to true scale: its nucleus is right in the middle, but on your screen it is about 0.013 pixels wide. Zoom in 22,000 times to find it, then scale it up to a grain of sand.\n\nTHE NUMBERS\nBohr radius a0 = 5.29177 x 10^-11 m (NIST, CODATA 2022). The atom is drawn 2 a0 wide (840 pixels).\nProton rms charge radius rp = 8.4075 x 10^-16 m (NIST, CODATA 2022). A hydrogen nucleus is one proton.\nAtom width / proton width = a0 / rp = about 63,000.\nIf the proton were a 1 mm grain of sand, the atom would be about 63 m across: 35 people of 1.8 m lying head to toe.\nProton-electron mass ratio = 1836.15 (NIST, CODATA 2022), so the nucleus holds 1836.15 / 1837.15 = 99.95% of the atom's mass.\nVolume: (1/63,000)^3 = 4 x 10^-15, so the atom is 99.9999999999996% empty space by this measure.\n\nHOW IT IS DRAWN\nThe proton and the Bohr radius are drawn to the same true scale. The electron cloud's glow and dots are an illustration of where the electron is likely to be found, not a photograph. A real electron cloud has no sharp edge, so 'the size of the atom' here means twice the Bohr radius. Why things feel solid is simplified: the electrons of neighboring atoms repel each other.\n\nSOURCES\nNIST, 2022 CODATA recommended values (wallet card): https://physics.nist.gov/cuu/pdf/wallet_2022.pdf\nNIST, CODATA recommended values of the fundamental physical constants: 2022 (proton rms charge radius, Table XXXIII): https://physics.nist.gov/cuu/pdf/JPCRD2022CODATA.pdf\n\nThis is an animation. Narration is an AI voice.\n\nIf the nucleus were the size of a grain of sand, what would you compare the atom to?\n\n#atom #physics #shorts"
+}
