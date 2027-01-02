@@ -1,0 +1,25 @@
+{
+ "account": "240635",
+ "video_url": "https://raw.githubusercontent.com/eowkdqhzjf12-stack/true-scale-sky/main/videos/25-what-if-you-fell-into-a-black-hole.mp4",
+ "title": "What Would Happen If You Fell Into a Black Hole? (True Scale)",
+ "made_for_kids": false,
+ "privacy_status": "private",
+ "publish_at": "2027-01-02T20:00:00+09:00",
+ "category_id": "28",
+ "tags": [
+  "black hole",
+  "falling into a black hole",
+  "spaghettification",
+  "event horizon",
+  "Sagittarius A*",
+  "NASA simulation",
+  "time dilation",
+  "general relativity",
+  "space",
+  "astronomy",
+  "true scale",
+  "science explained"
+ ],
+ "description": "What would actually happen if you fell into a black hole? Dr. Halden, our (animated) astronomer, walks through the plunge using the numbers from NASA's black hole simulation: which black hole to pick, the three-hour fall, why your friends would see you freeze at the edge, the astronaut who came back 36 minutes younger, and the 12.8 seconds after you cross the event horizon.\n\nCHAPTERS\n0:00 You fall in, but nobody sees you land\n0:24 Choose your black hole\n1:44 The fall: about three hours\n2:14 The view from outside: frozen stars\n2:42 The time trick: 36 minutes younger\n3:18 Crossing the edge: 12.8 seconds\n4:09 How do we know?\n4:42 The verdict\n\nTHE NUMBERS\nNASA's simulated black hole: 4.3 million times the Sun's mass, similar to Sagittarius A* at the center of the Milky Way. Its event horizon spans about 25 million km, about 17% of the Earth-Sun distance (roughly 18 Suns side by side; the Sun is 1.39 million km wide).\nStellar-mass black holes contain up to about 30 solar masses. A 30-solar-mass black hole's event horizon is about 180 km across (2 x 2.95 km per solar mass x 30), so about 1 h 48 min at 100 km/h.\nThe camera starts about 640 million km away (about 4.3 times the Earth-Sun distance), makes almost two 30-minute orbits and reaches the horizon after about 3 hours. After crossing, spaghettification destroys it 12.8 seconds later; the singularity is about 128,000 km further in.\nA 6-hour round trip close to the black hole leaves the astronaut 36 minutes younger than her colleagues.\nThe visualizations produced about 10 terabytes of data and ran for about 5 days on 0.3% of the Discover supercomputer's 129,000 processors; a typical laptop would need more than a decade.\nSagittarius A* is about 27,000 light-years away; its first image was released in 2022 and it looks about as big as a donut on the Moon.\n\nSOURCES\nNASA, \"New NASA Black Hole Visualization Takes Viewers Beyond the Brink\" (simulation by Jeremy Schnittman and Brian Powell, NASA Goddard): https://science.nasa.gov/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/\nNSF, first image of Sagittarius A* (Event Horizon Telescope, 2022): https://www.nsf.gov/news/we-got-it-astronomers-reveal-first-image-black\nSun and Earth-Sun distance: https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html\n\nThis is an animation. Dr. Halden is a fictional character and the narration is an AI voice. All pictures and music are made with code.\n\nWhich black hole would you choose?\n\n#blackhole #space #astronomy",
+ "thumbnail": "https://raw.githubusercontent.com/eowkdqhzjf12-stack/true-scale-sky/main/videos/25-thumbnail.jpg"
+}
